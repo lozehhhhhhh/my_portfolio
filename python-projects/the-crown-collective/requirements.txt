@@ -1,0 +1,3 @@
+# The Crown Collective - Python packages needed
+# (Tkinter is part of Python itself, so it does not need to be listed)
+Pillow>=9.0

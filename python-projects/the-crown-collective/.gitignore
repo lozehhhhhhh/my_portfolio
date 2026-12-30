@@ -1,0 +1,23 @@
+# Byte-compiled files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Files the app generates at runtime (created automatically)
+database/*.db
+database/*.db-journal
+receipts/*.txt
+reports/*.txt
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
